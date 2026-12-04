@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [versionize](https://github.com/versionize/versionize) for commit guidelines.
 
+<a name="7.0.2"></a>
+## [7.0.2](https://www.github.com/JaCraig/Aspectus/releases/tag/v7.0.2) (2026-12-04)
+
+### Bug Fixes
+
+* Bump the dependencies group with 1 update ([812c8c3](https://www.github.com/JaCraig/Aspectus/commit/812c8c3e32bd4e61769c0df2880c704f6e15c341))
+
+### Other
+
+* Merge pull request #225 from JaCraig/dependabot/nuget/dot-config/dependencies-e4a59442af ([7e63c68](https://www.github.com/JaCraig/Aspectus/commit/7e63c68e6cc105f85787bb5622c68c94a9f0c570))
+* Change Dependabot workflow trigger to pull_request ([274b331](https://www.github.com/JaCraig/Aspectus/commit/274b331ca44f38281ac4d0194917312ba0d07cc5))
+
 <a name="7.0.1"></a>
 ## [7.0.1](https://www.github.com/JaCraig/Aspectus/releases/tag/v7.0.1) (2026-11-12)
 
